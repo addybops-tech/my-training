@@ -1,0 +1,4 @@
+# My Training — GitHub Pages
+Upload the contents of this folder (not the ZIP) to the root of a GitHub repository. In Settings → Pages select Deploy from a branch, main, /(root), Save. Open the published HTTPS address in Safari, Share → Add to Home Screen → Open as Web App.
+
+Export a JSON backup in Scriptable before migration, then import in the installed web app under Settings. Browser and Home Screen storage may be separate. Data stays in browser localStorage; photos consume limited storage, so export regularly. Never upload backups to GitHub. Offline use is available after the initial online load and service worker caching. Rest audio requires an active foreground page and may be muted or suspended by iOS. Apple Health requires manual JSON transfers via Shortcuts; no direct access. Import JSON fields bw (kg), bodyfat (percent). Export produces date, latest measured values and daily nutrition totals. Technique diagrams and external search links are retained.
